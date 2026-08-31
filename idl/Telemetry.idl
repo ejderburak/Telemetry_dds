@@ -1,0 +1,6 @@
+struct Telemetry
+{
+  double roll;
+  double pitch;
+  double yaw;
+};
